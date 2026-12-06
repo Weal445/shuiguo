@@ -1,0 +1,85 @@
+{
+  "item": {
+    "id": "com.keal.fruitmatch",
+    "restype": "quick_app",
+    "name": "水果消消乐",
+    "description": "腕上休闲小游戏 【水果消消乐】\n滑动水果，或依次点击两个相邻的水果，即可交换位置。\n横向或纵向连成 3 个及以上相同水果，就能消除它们。\n消除后，上方水果会落下补位，还可能触发连锁消除。\n只有能消除水果的交换才会消耗步数，连锁消除不额外扣步数。\n消除的水果越多，星级进度越高，每关最多可获得 3 颗星。\n剩余步数用完后结算，至少点亮 1 颗星即可通关。\n游戏共有 100 关，前期水果种类较少，后续逐步增加。\n找不到可以消除的组合时，可以点击「提示」\n​",
+    "preview": [
+      "media/14599.png",
+      "media/14601.png",
+      "media/14602.png",
+      "media/14603.png",
+      "media/14600.png",
+      "media/14611.png",
+      "media/14612.png"
+    ],
+    "icon": "media/14613.png",
+    "cover": "media/14614.jpg",
+    "author": [
+      {
+        "name": "Keal",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "前往获取激活码",
+      "url": "https://kealnb.cc",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.6.1",
+      "file_name": "downloads/水果消消乐-方屏-v1.6.1-release.rpk",
+      "versionCode": 11
+    },
+    "xmrw5xring": {
+      "version": "1.6.1",
+      "file_name": "downloads/水果消消乐-方屏-v1.6.1-release.rpk",
+      "versionCode": 11
+    },
+    "xmrw6": {
+      "version": "1.6.1",
+      "file_name": "downloads/水果消消乐-方屏-v1.6.1-release.rpk",
+      "versionCode": 11
+    },
+    "xmb9p": {
+      "version": "1.6.1",
+      "file_name": "downloads/水果消消乐-方屏-v1.6.1-release.rpk",
+      "versionCode": 11
+    },
+    "xmb10p": {
+      "version": "1.6.1",
+      "file_name": "downloads/水果消消乐-方屏-v1.6.1-release.rpk",
+      "versionCode": 11
+    },
+    "xmb10": {
+      "version": "1.6.1",
+      "file_name": "downloads/水果消消乐-胶囊屏-v1.6.1-release.rpk",
+      "versionCode": 11
+    },
+    "xmb10nfc": {
+      "version": "1.6.1",
+      "file_name": "downloads/水果消消乐-胶囊屏-v1.6.1-release.rpk",
+      "versionCode": 11
+    },
+    "xmb11": {
+      "version": "1.6.1",
+      "file_name": "downloads/水果消消乐-胶囊屏-v1.6.1-release.rpk",
+      "versionCode": 11
+    },
+    "xmb11nfc": {
+      "version": "1.6.1",
+      "file_name": "downloads/水果消消乐-胶囊屏-v1.6.1-release.rpk",
+      "versionCode": 11
+    },
+    "xmb9": {
+      "version": "1.6.1",
+      "file_name": "downloads/水果消消乐-胶囊屏-v1.6.1-release.rpk",
+      "versionCode": 11
+    }
+  },
+  "ext": {}
+}
